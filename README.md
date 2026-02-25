@@ -1,0 +1,1 @@
+# TelemetryFlow-Data\n\n**TelemetryFlow: Product Usage Data Engine - Scalable streaming architecture leveraging Kafka and Python.**\n\n## Tech Stack\n- Python\n- Kafka\n- pandas\n- AWS S3\n
